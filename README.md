@@ -28,6 +28,7 @@ Here are the shows we've done, in reverse chronological order:
 | Date | Recording | Notes |
 | ---- | ---- | ---- |
 | **2026** |||
+| November 30th, 2026 | [People Who Are Really Serious About Packets Should Make Their Own NICs](https://youtu.be/cE_EFvZ23EI) | [Notes](./2026_11_30.md) |
 | November 9th, 2026 | [The Power of the Purse with Libby Cantrill](https://youtu.be/ZqX69TzsTEA) | [Notes](./2026_11_09.md) |
 | October 26th, 2026 | [Books in the Box VI](https://youtu.be/59C8fnKGywg) | [Notes](./2026_10_26.md) |
 | October 19th, 2026 | [Dead Printers Tell No Tales](https://youtu.be/XloIUctqfGc) | [Notes](./2026_10_19.md) |
